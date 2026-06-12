@@ -1,0 +1,16 @@
+# Python
+*.py[co]
+__pycache__/
+*.egg-info/
+dist/
+.venv/
+.python-version
+
+# uv
+uv.lock
+
+# Editors
+*.swp
+*~
+.idea/
+.DS_Store
